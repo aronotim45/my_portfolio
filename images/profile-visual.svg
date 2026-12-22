@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+<title id="title">Data and artificial intelligence illustration</title><desc id="desc">Abstract teal illustration of connected data points, a human profile silhouette and a digital grid.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1f2eb"/><stop offset="1" stop-color="#c5e4d9"/></linearGradient>
+ <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087e78"/><stop offset="1" stop-color="#123e43"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d6c4e"/><stop offset="1" stop-color="#6f4938"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#4b9b89" stroke-opacity=".16"/></pattern>
+</defs>
+<circle cx="320" cy="320" r="292" fill="url(#bg)"/><circle cx="320" cy="320" r="255" fill="url(#grid)"/>
+<circle cx="320" cy="320" r="218" fill="none" stroke="#168b7d" stroke-opacity=".23" stroke-width="2" stroke-dasharray="4 12"/>
+<g fill="none" stroke="#168b7d" stroke-width="3" stroke-linecap="round" opacity=".65">
+ <path d="M105 224L185 170L244 211M420 140L490 196L537 168M448 438L520 482L553 425M116 430L176 474L224 430"/>
+ <path d="M130 300L190 300L225 270M435 286L495 286L526 324"/>
+</g>
+<g fill="#fff" stroke="#168b7d" stroke-width="3"><circle cx="105" cy="224" r="8"/><circle cx="185" cy="170" r="7"/><circle cx="244" cy="211" r="6"/><circle cx="420" cy="140" r="7"/><circle cx="490" cy="196" r="8"/><circle cx="537" cy="168" r="6"/><circle cx="448" cy="438" r="7"/><circle cx="520" cy="482" r="8"/><circle cx="553" cy="425" r="6"/><circle cx="116" cy="430" r="7"/><circle cx="176" cy="474" r="6"/></g>
+<g transform="translate(0 10)">
+ <path d="M166 542c12-91 77-145 154-145s143 54 154 145" fill="url(#shirt)"/>
+ <path d="M270 386l50 65 50-65-12-38h-76z" fill="#81563f"/>
+ <path d="M239 245c0-77 36-123 91-123 62 0 91 49 91 123v54c0 70-44 119-91 119s-91-49-91-119z" fill="url(#skin)"/>
+ <path d="M230 254c-7-90 36-151 106-151 73 0 111 58 95 153-10-21-24-35-46-45-37 8-80-2-112-23-6 28-20 50-43 66z" fill="#172c2c"/>
+ <path d="M264 277c12-8 25-8 37 0M342 277c12-8 25-8 37 0" fill="none" stroke="#3c2924" stroke-width="6" stroke-linecap="round"/>
+ <path d="M303 337c13 10 28 10 41 0" fill="none" stroke="#4e3029" stroke-width="5" stroke-linecap="round"/>
+ <path d="M288 309h1M357 309h1" stroke="#30201d" stroke-width="7" stroke-linecap="round"/>
+ <path d="M252 421l68 30 68-30 33 26-31 95H250l-31-95z" fill="#f3f7f2"/>
+ <path d="M320 451l-23 31 23 61 23-61z" fill="#087e78"/>
+</g>
+<g transform="translate(412 340)"><rect width="112" height="82" rx="12" fill="#fff" stroke="#b4d9cc" stroke-width="2"/><path d="M18 58V42h12v16M42 58V27h12v31M66 58V16h12v42" fill="none" stroke="#087e78" stroke-width="7" stroke-linecap="round"/><path d="M17 67h78" stroke="#d4e8df" stroke-width="3"/></g>
+<g transform="translate(102 340)"><circle cx="35" cy="35" r="34" fill="#fff" stroke="#b4d9cc" stroke-width="2"/><circle cx="35" cy="35" r="19" fill="none" stroke="#087e78" stroke-width="4"/><path d="M35 8v54M8 35h54" stroke="#087e78" stroke-width="3" opacity=".6"/><circle cx="35" cy="35" r="6" fill="#087e78"/></g>
+<circle cx="320" cy="320" r="292" fill="none" stroke="#fff" stroke-width="12" opacity=".65"/>
+</svg>

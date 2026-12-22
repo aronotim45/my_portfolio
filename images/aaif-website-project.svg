@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="t d">
+<title id="t">AAIF website project preview</title><desc id="d">Stylized browser preview of the Australia Africa Investment Facilitators website.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c3039"/><stop offset="1" stop-color="#176a65"/></linearGradient><linearGradient id="gold" x2="1" y2="1"><stop stop-color="#e9c879"/><stop offset="1" stop-color="#bd9143"/></linearGradient></defs>
+<rect width="1000" height="620" rx="24" fill="#e9efeb"/><rect x="28" y="28" width="944" height="564" rx="15" fill="#fff"/>
+<path d="M43 28h914a15 15 0 0 1 15 15v37H28V43a15 15 0 0 1 15-15" fill="#f1f4f2"/>
+<circle cx="55" cy="52" r="6" fill="#e58a7e"/><circle cx="76" cy="52" r="6" fill="#e8c56d"/><circle cx="97" cy="52" r="6" fill="#83b99b"/><rect x="330" y="42" width="340" height="20" rx="10" fill="#fff"/><text x="500" y="56" font-family="Arial,sans-serif" font-size="10" fill="#7c8a84" text-anchor="middle">aaifafrica.com.au</text>
+<rect x="28" y="80" width="944" height="512" fill="#f8faf8"/><rect x="28" y="80" width="944" height="57" fill="#fff"/>
+<text x="66" y="115" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#173d3c">AAIF <tspan fill="#bd9143">PTY LTD</tspan></text>
+<g font-family="Arial,sans-serif" font-size="12" fill="#50645f"><text x="560" y="114">HOME</text><text x="625" y="114">ABOUT</text><text x="690" y="114">SERVICES</text><text x="770" y="114">PROJECTS</text></g>
+<rect x="28" y="137" width="944" height="455" fill="url(#bg)"/>
+<circle cx="820" cy="350" r="195" fill="#fff" opacity=".06"/><circle cx="820" cy="350" r="145" fill="none" stroke="#e9c879" stroke-opacity=".5" stroke-width="2"/>
+<path d="M690 365l70-100 55 50 80-120" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="690" cy="365" r="8" fill="#e9c879"/><circle cx="760" cy="265" r="8" fill="#e9c879"/><circle cx="815" cy="315" r="8" fill="#e9c879"/><circle cx="895" cy="195" r="8" fill="#e9c879"/>
+<text x="82" y="235" font-family="Arial,sans-serif" font-size="13" letter-spacing="3" fill="#e9c879">AUSTRALIA AFRICA INVESTMENT FACILITATORS</text>
+<text x="82" y="300" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#fff">Your Gateway to</text><text x="82" y="352" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#fff">Africa’s High-Potential</text><text x="82" y="404" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#e9c879">Markets</text>
+<text x="84" y="449" font-family="Arial,sans-serif" font-size="15" fill="#d0e0db">Connecting global investors with opportunities across Africa.</text>
+<rect x="82" y="485" width="165" height="43" rx="5" fill="#d2ad62"/><text x="164" y="512" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#173d3c" text-anchor="middle">CONTACT US</text>
+<text x="900" y="558" font-family="Arial,sans-serif" font-size="10" fill="#c4d6d0" text-anchor="end">PROJECT PREVIEW</text>
+</svg>
